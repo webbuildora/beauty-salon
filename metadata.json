@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Bridal Makeup Studio",
+  "description": "Cinema-style portfolio and inquiry website for Vivienne Luxury Bridal Artistry, specializing in premier Tamil, Sinhalese and South Asian wedding stylings in Europe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
